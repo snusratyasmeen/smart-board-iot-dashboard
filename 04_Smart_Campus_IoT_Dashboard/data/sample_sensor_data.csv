@@ -1,0 +1,5 @@
+timestamp,building,temperature,humidity,energy_kwh,occupancy
+2026-08-30 09:00,CSE Block,27.4,58,145,85
+2026-08-30 09:00,ECE Block,29.1,61,178,112
+2026-08-30 09:00,Library,25.8,54,132,76
+2026-08-30 09:00,Admin Block,28.3,60,121,49
